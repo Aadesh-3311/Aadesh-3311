@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aadesh Gund!
 
-# to see real account mail me on aadeshgund.2006@gmail.com
+# To see real, account mail me on aadeshgund.2006@gmail.com
 
 ### 💻 Backend Developer | 🚀 AI Engineer | 🌱 Always Learning
 
