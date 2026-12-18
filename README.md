@@ -1,19 +1,19 @@
-# 👋 Hi, I'm Your Name!
+# 👋 Hi, I'm Aadesh Gund!
 
-### 💻 Developer | 🚀 Tech Enthusiast | 🌱 Always Learning
+### 💻 Backend Developer | 🚀 AI Engineer | 🌱 Always Learning
 
-Welcome to my GitHub profile! I'm passionate about building projects, learning new technologies, and solving problems with code.
+Welcome to my GitHub profile! I'm love about building things, learning new technologies, and solving problems.
 
 ---
 
 ## 🚀 About Me
 
-- 🔭 I’m currently working on **[Your Project]**
-- 🌱 I’m currently learning **[Technology]**
-- 👯 I’m looking to collaborate on **Open Source Projects**
-- 💬 Ask me about **[Your Skills]**
-- 📫 Reach me at **[your@email.com]**
-- ⚡ Fun fact: **I love building things with code!**
+- 🔭 I’m currently working on **[DevContext]**
+- 🌱 I’m currently learning **[Designing Scalble Systems]**
+- 👯 I’m looking to collaborate on **VYUHRA**
+- 💬 Ask me about **[anything]**
+- 📫 Reach me at **[aadeshgund.2006@gmail.com]**
+
 
 ---
 
