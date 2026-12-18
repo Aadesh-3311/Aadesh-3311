@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Aadesh Gund!
 
+# to see real account mail me on aadeshgund.2006@gmail.com
+
 ### 💻 Backend Developer | 🚀 AI Engineer | 🌱 Always Learning
 
 Welcome to my GitHub profile! I'm love about building things, learning new technologies, and solving problems.
